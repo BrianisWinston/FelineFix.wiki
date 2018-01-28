@@ -1,3 +1,3 @@
 # Database Schema
 
-Users
+## **Users**
