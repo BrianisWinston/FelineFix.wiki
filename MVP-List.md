@@ -2,7 +2,7 @@ FelineFix, an Instagram clone, is a social media application that allows users t
 ### 1. Hosting on Heroku (0.5 days)
 ### 2. New account creation, login, and guest/demo login (2 days)
 ### 3. Photos (2 days)
-* Users can create, view (index and show), and edit photos
+* Users can create, and view (index and show) photos, as well as edit the photos text
 ### 4. Likes / Comments (3 days)
 * Users can 'like' and comment on photos, both are displayed for each photo
 ### 5. Feed and Profile (1 day)
