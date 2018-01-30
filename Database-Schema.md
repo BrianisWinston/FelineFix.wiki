@@ -19,7 +19,7 @@
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
 | img_url | string | not null |
-| body | string | not null |
+| caption | string | not null |
 | user_id | integer | not null, indexed, foreign key | 
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
