@@ -16,18 +16,17 @@ photos
 * DELETE /api/photos/:id - remove a photo
 likes
 * POST /api/likes - like a photo
-* DELETE /api/likes - unlike a photo
+* DELETE /api/photos/:photo_id/likes - unlike a photo
 comments
-* GET /api/photos/:id/comments - returns a photos' comments
 * POST /api/photos/:id/comments - creates a comment for a photo
-* PATCH /api/photos/:id/comments - edits a comment for a photo
-* DELETE /api/photos/:id/comments - removes a comment from a photo
+* PATCH /api/comments/:comment_id - edits a comment for a photo
+* DELETE /api/comments/:comment_id - removes a comment from a photo
 
 ----
 Frontend Routes
 * /login
 * /signup
-* /feed - photo feed, homepage
+* / - photo feed, homepage
 * /users/:userId - user profile
 * /photos/new - create a photo
 * /photos/:photoId - photo show
