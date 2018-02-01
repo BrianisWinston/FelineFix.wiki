@@ -15,7 +15,7 @@
 ### Photos
 ---
 * PhotoIndexContainer + Photo Index
-   * Route:/#/dashboard
+   * Route:/#/
    * State: photos, users
    * Components:
       * PhotoIndexItem
