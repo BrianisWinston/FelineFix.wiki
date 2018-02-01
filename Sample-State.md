@@ -57,8 +57,6 @@
   session: {
     currentUser: {
       id: 29,
-      username: "kitty_lover",
-      img_url: "http://r.ddmcdn.com/s_f/o_1/cx_462/cy_245/cw_1349/ch_1349/w_720/APL/uploads/2015/06/caturday-shutterstock_149320799.jpg"
     }
   }
 }
